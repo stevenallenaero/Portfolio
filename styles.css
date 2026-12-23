@@ -17,3 +17,14 @@
 .controls-gallery .project-visual{background:#f4f6f8;border-color:#d7e2eb;padding:10px}
 .controls-gallery .project-visual img{max-height:none;width:100%;object-fit:contain}
 .controls-gallery .project-visual figcaption{color:#53677b}
+
+/* Compact project image sizing */
+.project-visual{max-width:760px;margin:0 auto}
+.project-visual img{max-height:360px;width:100%;object-fit:contain}
+.capstone-gallery .project-visual img{max-height:230px}
+.aircraft-gallery .project-visual img{max-height:300px}
+.controls-gallery .project-visual img{max-height:300px}
+@media(max-width:800px){
+ .project-visual{max-width:100%}
+ .project-visual img,.capstone-gallery .project-visual img,.aircraft-gallery .project-visual img,.controls-gallery .project-visual img{max-height:260px}
+}
