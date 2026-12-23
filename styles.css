@@ -93,3 +93,13 @@
 
 /* Professional headshot in About section */
 #about .two-col>div:first-child{display:flex;flex-direction:column;align-items:flex-start;gap:18px}#about .profile-headshot{display:block;width:min(100%,280px);aspect-ratio:4/5;object-fit:cover;object-position:center 28%;border-radius:4px;border:1px solid #d5dee7;box-shadow:0 12px 32px rgba(16,42,74,.12)}@media(max-width:760px){#about .profile-headshot{width:min(72%,260px)}}
+
+/* Hero identity panel and relocated aircraft schematic */
+.kent-logo-panel{background:#fff;min-height:410px;padding:48px;border:1px solid var(--line)}
+.kent-logo-panel img{display:block;width:min(100%,440px);height:auto;object-fit:contain}
+.kent-logo-panel .art-caption{margin-top:18px;color:var(--navy)}
+.aircraft-schematic{max-width:620px;margin:24px auto 8px}
+.aircraft-schematic .schematic-art{min-height:0;padding:18px}
+.aircraft-schematic .schematic-art svg{max-height:250px}
+.aircraft-schematic .art-caption{font-size:9px}
+@media(max-width:800px){.kent-logo-panel{min-height:280px;padding:28px}.aircraft-schematic{max-width:100%}}
