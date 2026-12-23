@@ -12,3 +12,8 @@
 .capstone-gallery{grid-template-columns:1fr 1fr;align-items:start}
 .capstone-gallery .project-visual img{max-height:390px}
 @media(max-width:800px){.capstone-gallery{grid-template-columns:1fr}.capstone-gallery .project-visual img{max-height:none}}
+
+.controls-gallery{margin-top:24px}
+.controls-gallery .project-visual{background:#f4f6f8;border-color:#d7e2eb;padding:10px}
+.controls-gallery .project-visual img{max-height:none;width:100%;object-fit:contain}
+.controls-gallery .project-visual figcaption{color:#53677b}
