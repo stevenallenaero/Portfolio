@@ -37,3 +37,7 @@
  .aircraft-gallery{grid-template-columns:1fr}
  .aircraft-gallery .project-visual img{max-height:260px}
 }
+
+@media(max-width:800px){
+ .project-gallery.aircraft-gallery{grid-template-columns:1fr!important}
+}
