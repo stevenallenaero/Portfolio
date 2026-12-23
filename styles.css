@@ -78,3 +78,12 @@
 
 /* Project detail pages */
 .detail-hero{background:#102a4a;color:#fff;padding:90px 0 70px}.detail-hero h1{font-size:clamp(42px,6vw,76px);line-height:1.05;max-width:950px;margin:18px 0}.detail-hero .lead{max-width:720px;color:#c6d8e8;margin-bottom:30px}.detail-content{max-width:980px}.detail-content h2{font-size:clamp(26px,3vw,38px);margin:42px 0 14px}.detail-content>p{max-width:850px;color:#344b61;line-height:1.8}.detail-content details{border:1px solid #d6e0e9;background:#fff;margin:12px 0;padding:0 20px}.detail-content summary{cursor:pointer;padding:18px 0;font-weight:800;color:#102a4a}.detail-content details[open] summary{border-bottom:1px solid #e2e9ef}.detail-content details ul,.detail-content details ol{padding:14px 0 14px 22px;color:#344b61;line-height:1.8}.detail-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:10px 0 35px}.detail-stats>div{background:#102a4a;color:#fff;padding:20px;display:flex;flex-direction:column;gap:8px}.detail-stats b{font-size:clamp(18px,2vw,25px)}.detail-stats span{font-size:12px;color:#b9cde0}.detail-content .project-gallery{margin:25px 0}.detail-content .project-visual{max-width:none}.detail-link{margin-top:20px}.detail-link .button{display:inline-block;text-decoration:none}.detail-content .flow{overflow-wrap:anywhere}@media(max-width:800px){.detail-hero{padding:65px 0 50px}.detail-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.detail-content .aircraft-gallery,.detail-content .capstone-gallery{grid-template-columns:1fr}}
+
+/* Capstone system diagrams */
+.capstone-schematics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0 14px;align-items:start}
+.capstone-schematics .project-visual{width:100%;max-width:none;min-width:0;margin:0;background:#fff;border-color:#d6e0e9;padding:10px;box-sizing:border-box}
+.capstone-schematics .project-visual img{width:100%;height:260px;max-height:260px;object-fit:contain;background:#fff}
+.capstone-schematics .wiring-visual{grid-column:1/-1}
+.capstone-schematics .wiring-visual img{height:auto;max-height:520px}
+.diagram-note{font-size:13px;background:#f1f5f8;border-left:3px solid #367eae;padding:14px 18px;margin:16px 0 28px}
+@media(max-width:800px){.capstone-schematics{grid-template-columns:1fr}.capstone-schematics .wiring-visual{grid-column:auto}.capstone-schematics .project-visual img{height:auto;max-height:420px}}
