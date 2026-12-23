@@ -28,3 +28,12 @@
  .project-visual{max-width:100%}
  .project-visual img,.capstone-gallery .project-visual img,.aircraft-gallery .project-visual img,.controls-gallery .project-visual img{max-height:260px}
 }
+
+/* Keep the two aircraft project visuals side by side */
+.aircraft-gallery{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.aircraft-gallery .project-visual{width:100%;max-width:none}
+.aircraft-gallery .project-visual img{max-height:230px}
+@media(max-width:800px){
+ .aircraft-gallery{grid-template-columns:1fr}
+ .aircraft-gallery .project-visual img{max-height:260px}
+}
